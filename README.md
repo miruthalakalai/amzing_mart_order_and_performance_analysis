@@ -47,6 +47,9 @@ Calculates the number of days between the order date and shipping date.
 - Comparing business measures using visualizations.
 - Understanding retail order and delivery performance.
 
+### Tableau Workbook
+Tableau Public Workbook: https://public.tableau.com/app/profile/miruthala.m.k/viz/AmazingMartOrderDeliveryPerformanceAnalysis/MonthlyOrderTrendfrom2011to2013
+
 ### 📁 Project Files
 - Tableau packaged workbook (`.twbx`)
 - Project documentation (`.docx`)
